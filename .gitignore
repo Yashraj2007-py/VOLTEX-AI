@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pkl
+*.pyc
+.DS_Store
+.env
+*.ipynb_checkpoints
+.streamlit/secrets.toml
+.venv/
